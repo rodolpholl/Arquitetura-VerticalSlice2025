@@ -1,0 +1,23 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="src/Core/BookStore.Domain/BookStore.Domain.csproj" />
+    <Project Path="src/Core/BookStore.Infrastructure/BookStore.Infrastructure.csproj" />
+    <Project Path="src/Core/BookStore.Shared/BookStore.Shared.csproj" />
+  </Folder>
+  <Folder Name="/Modules/">
+    <Project Path="src/Modules/BookStore.Catalog/BookStore.Catalog.csproj" />
+    <Project Path="src/Modules/BookStore.CustomerManagement/BookStore.CustomerManagement.csproj" />
+    <Project Path="src/Modules/BookStore.Reporting/BookStore.Reporting.csproj" />
+    <Project Path="src/Modules/BookStore.Sales/BookStore.Sales.csproj" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="src/Presentation/BookStore.API/BookStore.API.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="src/Tests/BookStore.API.Tests/BookStore.API.Tests.csproj" />
+    <Project Path="src/Tests/BookStore.Catalog.Tests/BookStore.Catalog.Tests.csproj" />
+    <Project Path="src/Tests/BookStore.CustomerManagement.Tests/BookStore.CustomerManagement.Tests.csproj" />
+    <Project Path="src/Tests/BookStore.Domain.Tests/BookStore.Domain.Tests.csproj" />
+    <Project Path="src/Tests/BookStore.Sales.Tests/BookStore.Sales.Tests.csproj" />
+  </Folder>
+</Solution>
